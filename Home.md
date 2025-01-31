@@ -13,3 +13,6 @@ Memory: 4096 MB
 Network: Default Switch
 Hard Disk: D:\DebianNGINX\Virtual Hard Disks\DebianNGINX.vhdx (VHDX, dynamically expanding)
 Operating System: Will be installed from M:\lnx\Debian\debian-12.9.0-amd64-netinst.iso
+```
+Koneelle määriteltiin kiinteä IP-osoite`192.168.222.70/24`.
+
