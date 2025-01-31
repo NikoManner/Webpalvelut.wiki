@@ -4,3 +4,12 @@ Yritys myy ja markkinoi sähköisiä paikkatietopalveluita. Niitä tuotetaan use
 
 ## NGINX-palvelin
 Palvelin luodaan **HyperV**-virtuaalikoneelle, jonka käyttöjärjestelmäna on **Debian 12**.
+
+Virtuaalikoneen asetusten yhteenveto;
+```
+Name: DebianNGINX
+Generation: Generation 2
+Memory: 4096 MB
+Network: Default Switch
+Hard Disk: D:\DebianNGINX\Virtual Hard Disks\DebianNGINX.vhdx (VHDX, dynamically expanding)
+Operating System: Will be installed from M:\lnx\Debian\debian-12.9.0-amd64-netinst.iso
