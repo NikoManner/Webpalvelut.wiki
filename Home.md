@@ -70,3 +70,10 @@ systemctl status webmin
 Webmin-palveluun päästään todellisen koneen selaimella osoitteessa http://192.168.222.70:10000. Palveluun voi kirjautua pääkäyttötunnuksella root. Työkalun avulla voidaan suorittaa palvelimen pääkäyttöön liittyvät tehtävät graafisesta käyttöliittymästä käsin. Web-sivujen päivitykseen voidaan käyttää ohjelman Tools-ryhmästä löytyvää File Manager-työkalua. NGINX-palvelimen sivut sijaitsevat hakemistossa var/www/html. Alkuperäisen index.nginx-debian.html-tiedoston voi nimetä uudelleen esim. old.index.nginx-debian.html, jolloin sitä ei enää käsitellä aloitussivuna. Tämän jälkeen kansioon tuodaan uusi aloitussivu index.html ja kansio assets, jossa on mm. sivuston kuvat. Lataus tehdään File-alasvetovalikon toiminnolla Upload. Kansioiden latauksessa on rastitettava valintaruutu Directory Upload
 
 ![image](https://github.com/user-attachments/assets/5985c129-bd3b-45a3-9741-99ae8830ede8)
+
+# Ylläpitäjän tiedostojen siirto
+Ylläpitäjä ei yleensä ole IT-ammattilainen, jolloin Webmin saattaa olla liian monimutkainen sovellus. Sivujen siirota varten asennettiin SFTP-palvelin.
+
+Suojattu (FTP-siirto File Transfer Protocol) SFTP edellyttää SSH-palvelun asentamisen. Se on asennettu koneeseen perusasennuksen yhteydessä. Jos asennus puuttuu, katso https://www.linuxtechi.com/setup-sftp-server-on-debian/ . Asennuksen voi varmistaa komennolla `systemctl status sshd`
+
+FTP-palvelimen käyttöoikeiksien määrittely helpottuu, kun ne annetaan ryhmälle. Ryhmän voi luoda esim. seuraavasti: `groupadd contentcreators`
