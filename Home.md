@@ -104,3 +104,6 @@ Match Group contentcreators
 # Restrict commands to stp only
 ForceCommand internal-sftp
 ```
+
+# PostgreSQL
+Web-palvelimen taustapalveluiden tuottamiseen tarvitaan tietokantapalvelin. **PostSQL** ja sen **PostGIS**-laajennus ovat useimpien paikkatietoja tarjoavien sovellusten taustalla.PostSQL-palvelimen voi asentaa Webmin-hallintasovelluksen avulla. Ainoastaan pääkäyttäjän salasana pitää määritellä erikseen joko komentoriviltä tai Usermin-työkalulla.
