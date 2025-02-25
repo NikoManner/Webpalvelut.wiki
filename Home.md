@@ -107,3 +107,7 @@ ForceCommand internal-sftp
 
 # PostgreSQL
 Web-palvelimen taustapalveluiden tuottamiseen tarvitaan tietokantapalvelin. **PostSQL** ja sen **PostGIS**-laajennus ovat useimpien paikkatietoja tarjoavien sovellusten taustalla.PostSQL-palvelimen voi asentaa Webmin-hallintasovelluksen avulla. Ainoastaan pääkäyttäjän salasana pitää määritellä erikseen joko komentoriviltä tai Usermin-työkalulla.
+
+Palvelimen asennus käynnistetään avaamalla `Un-used Modules` ja valitsemalla sieltä PostgreSQL Server. Asennuksen jälkeen lisätään vielä mahdolliset puuttuvat `Perl`-moduulit, jos asennus ilmoittaa niiden puuttuvan.  Ilmoitus on painike, joka suorittaa niiden asennuksen.
+
+Tämän jälkeen annetaan pääkäyttötunnukselle `postgres` salasanaksi esim. `Q2werty` ja tallennetaan käyttäjätiedot. Ulkopuoliset yhteydet sallitaan `Allowed Host`-painikkeella lisäämällä verkko 172.24.96.10/24 sallittujen koneiden listaan. Kaikki käyttätäjät pääsevät näistä osoitteista kaikkiin tietokantoihin ja salasanat kirjoitetaan MD5-algoritmilla (Message Digest version5). Tämä luo rivin `host all all 172.24.96.10/24 md5 `tiedostoon` `pg_hba.conf`
